@@ -1,0 +1,21 @@
+{
+  "inbounds": [{
+    "port": 80,
+    "protocol": "vless",
+    "settings": {
+      "clients": [{
+        "id": "90368a76-1db3-4563-b658-4db2db9e8aa1",
+        "flow": "xtls-rprx-vision"
+      }],
+      "decryption": "none"
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"
+    }
+  }],
+  "outbounds": [{
+    "protocol": "freedom",
+    "settings": {}
+  }]
+}
